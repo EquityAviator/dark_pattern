@@ -20,6 +20,10 @@ export interface LaunchPlaygroundOptions {
   /**
    * Custom browser command to open playground
    * @default 'open' on macOS, 'start' on Windows, 'xdg-open' on Linux
+   * @note Only whitelisted commands are allowed for security. Valid values include:
+   * - Platform defaults: 'open', 'start', 'xdg-open'
+   * - Common browsers: 'chrome', 'firefox', 'safari', 'chromium', 'microsoft-edge', 'edge'
+   * - Full paths: '/usr/bin/google-chrome', etc.
    */
   browserCommand?: string;
 
@@ -190,6 +194,55 @@ export function playgroundForAgent(agent: Agent) {
 }
 
 /**
+ * Allowed browser commands for different platforms
+ */
+const ALLOWED_BROWSER_COMMANDS = new Set([
+  // macOS
+  'open',
+  // Windows
+  'start',
+  // Linux
+  'xdg-open',
+  // Common browsers (can be extended if needed)
+  'google-chrome',
+  'chrome',
+  'firefox',
+  'safari',
+  'chromium',
+  'microsoft-edge',
+  'edge',
+]);
+
+/**
+ * Validate that the command is safe to execute
+ */
+function isValidBrowserCommand(command: string): boolean {
+  // Check if it's in the allowed list
+  if (ALLOWED_BROWSER_COMMANDS.has(command)) {
+    return true;
+  }
+  
+  // Allow full paths to common browser locations
+  const allowedPaths = [
+    '/usr/bin/open',
+    '/usr/local/bin/open',
+    '/usr/bin/xdg-open',
+    '/usr/local/bin/xdg-open',
+    '/usr/bin/google-chrome',
+    '/usr/bin/firefox',
+    '/usr/bin/safari',
+    '/usr/bin/chromium',
+    '/usr/bin/microsoft-edge',
+  ];
+  
+  if (allowedPaths.includes(command)) {
+    return true;
+  }
+  
+  return false;
+}
+
+/**
  * Open URL in browser using platform-appropriate command
  */
 async function openInBrowser(
@@ -202,6 +255,18 @@ async function openInBrowser(
     let args: string[];
 
     if (customCommand) {
+      // Validate the custom command to prevent command injection
+      if (!isValidBrowserCommand(customCommand)) {
+        const error = new Error(
+          `Invalid browser command: "${customCommand}". Only allowed commands are: ${Array.from(ALLOWED_BROWSER_COMMANDS).join(', ')}`,
+        );
+        if (verbose) {
+          console.warn('⚠️ ', error.message);
+          console.log(`🌐 Please open manually: ${url}`);
+        }
+        resolve();
+        return;
+      }
       command = customCommand;
       args = [url];
     } else {

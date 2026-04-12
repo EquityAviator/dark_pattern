@@ -1,0 +1,2164 @@
+{
+  "apps/chrome-extension": {
+    "root": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "name": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.1": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.2": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.3": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.executor": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.options": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.options.script": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata.scriptContent": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata.runCommand": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.executor": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options.script": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.scriptContent": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.runCommand": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.preview": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.preview.executor": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.preview.options": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.preview.metadata": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.preview.options.script": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.preview.metadata.scriptContent": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.preview.metadata.runCommand": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.pack-extension": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.pack-extension.executor": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.pack-extension.options": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.pack-extension.metadata": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.pack-extension.options.script": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.pack-extension.metadata.scriptContent": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.pack-extension.metadata.runCommand": [
+      "apps/chrome-extension/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.outputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.dev.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.dev.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "packages/core": {
+    "root": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "name": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.1": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.2": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.3": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.4": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.5": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.6": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.7": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.description": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageExports": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageMain": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.executor": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options.script": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.scriptContent": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.runCommand": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.executor": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.options": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.options.script": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata.scriptContent": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata.runCommand": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.executor": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.options": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.metadata": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.options.script": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.metadata.scriptContent": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.metadata.runCommand": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.executor": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.options": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.metadata": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.options.script": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.metadata.scriptContent": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.metadata.runCommand": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u.executor": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u.options": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u.metadata": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u.options.script": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u.metadata.scriptContent": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u.metadata.runCommand": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai.executor": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai.options": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai.metadata": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai.options.script": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai.metadata.scriptContent": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai.metadata.runCommand": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.computer": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.computer.executor": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.computer.options": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.computer.metadata": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.computer.options.script": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.computer.metadata.scriptContent": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.computer.metadata.runCommand": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:parse-action": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:parse-action.executor": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:parse-action.options": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:parse-action.metadata": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:parse-action.options.script": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:parse-action.metadata.scriptContent": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:parse-action.metadata.runCommand": [
+      "packages/core/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.dev.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.outputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build:watch.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build:watch.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "packages/playground": {
+    "root": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "name": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.1": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.2": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.3": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.4": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.5": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.description": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageExports": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.executor": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.options": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.options.script": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata.scriptContent": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata.runCommand": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.executor": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.options": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.metadata": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.options.script": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.metadata.scriptContent": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.metadata.runCommand": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.executor": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options.script": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.scriptContent": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.runCommand": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.executor": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.options": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.metadata": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.options.script": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.metadata.scriptContent": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.metadata.runCommand": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch.executor": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch.options": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch.metadata": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch.options.script": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch.metadata.scriptContent": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:watch.metadata.runCommand": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.type-check": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.type-check.executor": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.type-check.options": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.type-check.metadata": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.type-check.options.script": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.type-check.metadata.scriptContent": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.type-check.metadata.runCommand": [
+      "packages/playground/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.outputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build:watch.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build:watch.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.dev.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.dev.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "packages/recorder": {
+    "root": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "name": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.1": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.2": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageExports": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.executor": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.options": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.options.script": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata.scriptContent": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata.runCommand": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.executor": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options.script": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.scriptContent": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.runCommand": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.executor": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.options": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.metadata": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.options.script": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.metadata.scriptContent": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.metadata.runCommand": [
+      "packages/recorder/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.outputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.dev.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.dev.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build:watch.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build:watch.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "packages/shared": {
+    "root": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "name": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.1": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.2": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.3": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.4": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.5": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.6": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.7": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageExports": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageMain": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.executor": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options.script": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.scriptContent": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.runCommand": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.executor": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.options": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.options.script": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata.scriptContent": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata.runCommand": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:pkg": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:pkg.executor": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:pkg.options": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:pkg.metadata": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:pkg.options.script": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:pkg.metadata.scriptContent": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:pkg.metadata.runCommand": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:script": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:script.executor": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:script.options": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:script.metadata": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:script.options.script": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:script.metadata.scriptContent": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:script.metadata.runCommand": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.executor": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.options": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.metadata": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.options.script": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.metadata.scriptContent": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.metadata.runCommand": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.reset": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.reset.executor": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.reset.options": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.reset.metadata": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.reset.options.script": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.reset.metadata.scriptContent": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.reset.metadata.runCommand": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.executor": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.options": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.metadata": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.options.script": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.metadata.scriptContent": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.metadata.runCommand": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u.executor": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u.options": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u.metadata": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u.options.script": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u.metadata.scriptContent": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u.metadata.runCommand": [
+      "packages/shared/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.dev.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.outputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build:watch.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build:watch.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "packages/visualizer": {
+    "root": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "name": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.1": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.2": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.3": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageExports": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageMain": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.executor": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options.script": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.scriptContent": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.runCommand": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.executor": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.options": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.options.script": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata.scriptContent": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata.runCommand": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.executor": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.options": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.metadata": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.options.script": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.metadata.scriptContent": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.metadata.runCommand": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.serve": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.serve.executor": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.serve.options": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.serve.metadata": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.serve.options.script": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.serve.metadata.scriptContent": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.serve.metadata.runCommand": [
+      "packages/visualizer/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.dev.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.outputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build:watch.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build:watch.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "packages/web-integration": {
+    "root": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "name": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:AI UI automation": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:AI testing": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:Computer use": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:Browser use": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:Android use": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.1": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.2": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.3": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.4": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.5": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.6": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.7": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.8": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.9": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.10": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.11": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.12": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.13": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.description": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageExports": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageMain": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.executor": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options.script": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.scriptContent": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.runCommand": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev:server": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev:server.executor": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev:server.options": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev:server.metadata": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev:server.options.script": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev:server.metadata.scriptContent": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev:server.metadata.runCommand": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.executor": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.options": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.options.script": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata.scriptContent": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.metadata.runCommand": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.executor": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.options": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.metadata": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.options.script": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.metadata.scriptContent": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build:watch.metadata.runCommand": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.playground": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.playground.executor": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.playground.options": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.playground.metadata": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.playground.options.script": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.playground.metadata.scriptContent": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.playground.metadata.runCommand": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.executor": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.options": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.metadata": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.options.script": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.metadata.scriptContent": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.metadata.runCommand": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u.executor": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u.options": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u.metadata": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u.options.script": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u.metadata.scriptContent": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:u.metadata.runCommand": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai.executor": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai.options": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai.metadata": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai.options.script": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai.metadata.scriptContent": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai.metadata.runCommand": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai:cache": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai:cache.executor": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai:cache.options": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai:cache.metadata": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai:cache.options.script": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai:cache.metadata.scriptContent": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:ai:cache.metadata.runCommand": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e.executor": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e.options": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e.metadata": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e.options.script": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e.metadata.scriptContent": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e.metadata.runCommand": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:report": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:report.executor": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:report.options": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:report.metadata": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:report.options.script": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:report.metadata.scriptContent": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:report.metadata.runCommand": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:cache": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:cache.executor": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:cache.options": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:cache.metadata": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:cache.options.script": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:cache.metadata.scriptContent": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:cache.metadata.runCommand": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:ui": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:ui.executor": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:ui.options": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:ui.metadata": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:ui.options.script": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:ui.metadata.scriptContent": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:ui.metadata.runCommand": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:ui:cache": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:ui:cache.executor": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:ui:cache.options": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:ui:cache.metadata": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:ui:cache.options.script": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:ui:cache.metadata.scriptContent": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.e2e:ui:cache.metadata.runCommand": [
+      "packages/web-integration/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.dev.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.outputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build:watch.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.build:watch.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.e2e.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.e2e.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.e2e:ui.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.e2e:ui.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  }
+}
