@@ -1,0 +1,31 @@
+{
+  "name": "dark-pattern-hunter",
+  "version": "1.0.0",
+  "description": "Enterprise-grade AI-powered dark pattern detection platform",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nx run-many --target=dev --parallel=6",
+    "build": "nx run-many --target=build",
+    "test": "nx run-many --target=test",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "collect": "node scripts/collect-dark-patterns.mjs",
+    "prepare": "husky || true",
+    "docker:build": "docker build -t darkpatternhunter:latest .",
+    "docker:run": "docker-compose up -d"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@types/node": "^22.10.2",
+    "husky": "^9.1.7",
+    "nx": "^21.1.2",
+    "prettier": "^3.5.3",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.15.0"
+}
